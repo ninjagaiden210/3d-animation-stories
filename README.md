@@ -48,7 +48,7 @@ This is the free edition. The full version is for making your own stories, not o
 - **Women and children**, with outfit changes
 - **10 more scenes**: a paraglider pulled into a storm, rescuers arriving, days passing, a tag board and more
 
-**[Get the full version in the AI Creator Club community](https://www.skool.com/akira-studio-9814/about)**
+**[Get the full version in the AI Creator Club](https://www.skool.com/akira-studio-9814/about)**
 
 ![Full version](docs/full.jpg)
 
