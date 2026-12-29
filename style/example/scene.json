@@ -1,0 +1,28 @@
+{
+ "shows_text": "A person in a field looks up at the sky; on the right word, they flinch.",
+ "shows": ["man"],
+ "options": {
+  "sky": {"choices": [["storm", ["storm*", "thunder*"]], ["night", ["night"]], ["day", ["morning", "noon"]]], "default": "afternoon"}
+ },
+ "moments": {
+  "look": {
+   "mood": "waiting",
+   "strong": ["looks up", "look up", "looked up", "the sky", "stares at"],
+   "support": ["sky", "field", "storm", "cloud*"],
+   "minimum": 1.6,
+   "cues": {"startle": {"words": ["thunder*", "suddenly", "explode*", "lightning"], "fallback": "start+65%"}},
+   "data": {"startle": "startle"},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [0.9, -3.4, 1.0], "aim": [0, 0, 1.25], "lens": 30, "loose": 1},
+     {"t": "end", "pos": [0.35, -1.7, 1.45], "aim": [0, 0, 1.52], "lens": 36, "loose": 1}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [1.4, -3.6, 1.0], "aim": [0.55, 0, 1.3], "lens": 28, "loose": 1},
+     {"t": "end", "pos": [0.8, -2.0, 1.45], "aim": [0.35, 0, 1.5], "lens": 34, "loose": 1}
+    ]
+   },
+   "sound": [["start", "wind", {"until": "end", "g": -24}], ["startle", "thunder", {"g": -8}]]
+  }
+ }
+}

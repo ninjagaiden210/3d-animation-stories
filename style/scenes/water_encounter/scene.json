@@ -1,0 +1,88 @@
+{
+ "shows_text": "An old-style diver rises from the water in front of the trapped person, startles them and hands over food.",
+ "moments": {
+  "scare": {
+   "mood": "fear",
+   "strong": ["monster*", "terrif*", "scream*", "ghost", "looks like"],
+   "support": ["him", "her", "thinks"],
+   "only_after": ["rise"],
+   "minimum": 1.0,
+   "continues_with": ["give"],
+   "cues": {
+    "ve": {"words": ["him", "her", "thinks"], "fallback": "start+10%"},
+    "monster": {"words": ["monster*", "ghost"], "fallback": "start+70%"}
+   },
+   "data": {"ve": "ve"},
+   "camera": {
+    "vertical": [
+     {"t": "ve+.25", "pos": [-0.8, -1.42, 0.88], "aim": [0.34, 0.14, 1.0], "lens": 38},
+     {"t": "monster", "pos": [-0.88, -1.06, 0.9], "aim": [0.4, 0.18, 1.05], "lens": 46},
+     {"t": "end", "pos": [-0.86, -1.0, 0.91], "aim": [0.4, 0.18, 1.06], "lens": 49}
+    ],
+    "horizontal": [
+     {"t": "ve+.25", "pos": [-0.45, -1.4, 1.02], "aim": [0.16, 0.16, 1.05], "lens": 32},
+     {"t": "monster", "pos": [-0.42, -1.15, 1.06], "aim": [0.2, 0.18, 1.08], "lens": 34},
+     {"t": "end", "pos": [-0.4, -1.12, 1.05], "aim": [0.2, 0.18, 1.07], "lens": 34}
+    ]
+   },
+   "sound": [
+    ["ve", "startle", {"g": -12}],
+    ["ve+.05", "breath", {"g": -15, "d": 0.45}],
+    ["ve+.3", "heartbeat", {"until": "end", "g": -13, "step": 0.62}]
+   ]
+  },
+  "give": {
+   "mood": "relief",
+   "strong": ["dinner", "food", "meal", "supplies", "soup"],
+   "support": ["bring*", "carr*", "him"],
+   "only_after": ["rise", "scare"],
+   "minimum": 1.0,
+   "continues_with": [],
+   "cues": {"da": {"words": ["bring*", "carr*", "him"], "fallback": "start+20%"}},
+   "data": {"give": "da-.25"},
+   "camera": {
+    "vertical": [
+     {"t": "da+.35", "pos": [-0.06, -1.95, 0.72], "aim": [0.08, 0, 0.72], "lens": 36},
+     {"t": "end", "pos": [0.04, -1.62, 0.72], "aim": [0.14, -0.05, 0.76], "lens": 38}
+    ],
+    "horizontal": [
+     {"t": "da+.35", "pos": [-0.06, -1.95, 0.72], "aim": [0.06, 0, 0.74], "lens": 28},
+     {"t": "end", "pos": [0.04, -1.7, 0.74], "aim": [0.1, -0.05, 0.78], "lens": 30}
+    ]
+   },
+   "sound": [["da-.1", "water_rise", {"g": -15}], ["da+.5", "tin", {"g": -23, "pan": 0}], ["da+.9", "tag_swing", {"g": -25, "d": 0.8}]]
+  },
+  "rise": {
+   "mood": "fear",
+   "strong": ["helmet", "out of the water", "from the water", "from the dark water", "from underwater", "come up", "comes up", "came up"],
+   "support": ["diver*", "rise*", "rose", "surface*", "emerge*", "brass", "appears", "water"],
+   "needs_in_story": [["diver", "divers"], ["trapped", "stuck", "pinned", "buried", "one", "cave", "tunnel*"]],
+   "minimum": 1.6,
+   "continues_with": ["scare", "give"],
+   "cues": {"rise": {"words": ["rise*", "rose", "surface*", "emerge*", "appears"], "fallback": "start+55%"}},
+   "data": {"rise": "rise"},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [-0.3, -2.15, 0.3], "aim": [-0.12, 0, 0.42], "lens": 33},
+     {"t": "rise", "pos": [-0.24, -2.05, 0.42], "aim": [-0.08, 0, 0.55], "lens": 33},
+     {"t": "rise+.9", "pos": [-0.12, -2.25, 0.64], "aim": [0.06, 0, 0.66], "lens": 34}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [-0.3, -2.2, 0.4], "aim": [0, 0, 0.55], "lens": 25},
+     {"t": "rise", "pos": [-0.24, -2.1, 0.48], "aim": [0.02, 0, 0.62], "lens": 25},
+     {"t": "rise+.9", "pos": [-0.12, -2.2, 0.66], "aim": [0.05, 0, 0.7], "lens": 26}
+    ]
+   },
+   "sound": [
+    ["start", "cave", {"until": "end", "g": -22}],
+    ["start", "droplets", {"until": "end", "g": -24}],
+    ["start+.2", "bubbling", {"until": "rise+.4", "g": -13}],
+    ["rise-.1", "water_rise", {"g": -9}],
+    ["rise+.45", "helmet_air", {"g": -19}]
+   ],
+   "needs_in_sentence": [["diver*", "helmet"]]
+  }
+ },
+ "shows": ["man"],
+ "weight": -5
+}

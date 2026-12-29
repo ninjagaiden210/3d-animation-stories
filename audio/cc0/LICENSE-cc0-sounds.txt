@@ -1,0 +1,26 @@
+Real recordings added to the engine's sfx/ folder (cut, trimmed and levelled; whoosh and stamp are slowed and filtered).
+Every source below is CC0 1.0 (public domain dedication) or public domain, as stated on its page when it was downloaded
+(2026-12-07). No attribution is required; the sources are listed so they can be checked.
+
+whoosh/  swish/   "Swishes Sound Pack" by artisticdude, CC0
+                  https://opengameart.org/content/swishes-sound-pack
+                  (swish/ = the swishes as recorded; whoosh/ = the same slowed down to an airy whoosh)
+pop/              "Pop sounds" by cogitollc, CC0
+                  https://opengameart.org/content/pop-sounds
+chime/            "Bell dings/chimes" by PWL, CC0 (ding_*)
+                  https://opengameart.org/content/bell-dingschimes
+                  "Chime.wav", CC0, https://commons.wikimedia.org/wiki/File:Chime.wav (chime_01)
+splash/           "40 CC0 water/splash/slime SFX" by rubberduck, CC0
+                  https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+rumble/           "Tonitrus.ogg" (thunder), public domain
+                  https://commons.wikimedia.org/wiki/File:Tonitrus.ogg
+train/            "Parovoz sound.ogg" (a steam locomotive whistle), public domain
+                  https://commons.wikimedia.org/wiki/File:Parovoz_sound.ogg
+steam/            "Steam release sounds" by bart, CC0
+                  https://opengameart.org/content/steam-release-sounds
+whistle/          "referee whistle blow gymnasium" by SpliceSound, CC0
+                  https://freesound.org/people/SpliceSound/sounds/218318/
+                  https://commons.wikimedia.org/wiki/File:218318_splicesound_referee-whistle-blow-gymnasium.wav
+crowd/            "Crowd Shouting/Speaking Ambience", CC0
+                  https://opengameart.org/sites/default/files/crowd_shouting_0.ogg
+stamp/            made from Kenney's RPG Audio "bookPlace" (CC0, see LICENSE-kenney-rpg-audio.txt), slowed and filtered

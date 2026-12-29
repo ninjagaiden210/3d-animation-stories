@@ -1,0 +1,67 @@
+{
+ "shows_text": "A tunnel exit: the person walks out leaning on a rescuer, or goes back to work with a pickaxe.",
+ "options": {
+  "soil": {
+   "choices": [
+    ["outback", ["australia*", "outback", "desert*", "sahara", "arizona", "nevada"]],
+    ["snow", ["snow*", "alps", "blizzard", "arctic", "antarctic*"]]
+   ],
+   "default": "field"
+  }
+ },
+ "moments": {
+  "enter": {
+   "mood": "road",
+   "strong": ["back to work", "goes back", "went back", "returns", "returned"],
+   "support": ["underground", "mine", "work", "later", "weeks", "months"],
+   "needs_in_story": [["mine*", "shaft*", "tunnel*", "cave", "caves", "cavern*", "well"]],
+   "minimum": 1.6,
+   "data": {"direction": "enter", "look_back": "end-1.4"},
+   "cues": {},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [0.95, -6.0, 1.05], "aim": [0.05, -1.6, 1.25], "lens": 30},
+     {"t": "start+50%", "pos": [0.35, -4.75, 1.45], "aim": [0.0, -1.6, 1.32], "lens": 32},
+     {"t": "end", "pos": [-0.62, -3.85, 1.58], "aim": [0.02, -1.95, 1.48], "lens": 36}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [1.3, -6.0, 1.15], "aim": [0.2, -1.6, 1.3], "lens": 25},
+     {"t": "start+50%", "pos": [0.4, -4.9, 1.45], "aim": [0.1, -1.6, 1.35], "lens": 27},
+     {"t": "end", "pos": [-0.62, -4.0, 1.58], "aim": [0.1, -1.95, 1.45], "lens": 29}
+    ]
+   },
+   "sound": [
+    ["start", "cricket", {"until": "start+55%", "g": -34}],
+    ["start+.1", "footsteps", {"until": "end", "g": -16, "step": 0.56}],
+    ["start+30%", "cave", {"until": "end", "g": -22}]
+   ]
+  },
+  "out": {
+   "mood": "relief",
+   "strong": ["out alive", "gets out", "got out", "freed", "pulled out", "rescued", "set free", "comes out", "walks out"],
+   "support": ["he", "she", "alive", "finally", "free", "light", "him"],
+   "needs_in_story": [["mine*", "shaft*", "tunnel*", "cave", "caves", "cavern*", "well"]],
+   "no": ["one doesn't", "word gets out", "word got out", "news gets out", "news got out", "story gets out"],
+   "minimum": 1.1,
+   "data": {"direction": "out"},
+   "cues": {},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [0.4, -3.2, 1.4], "aim": [0.05, 0.0, 1.22], "lens": 32},
+     {"t": "end", "pos": [0.14, -2.05, 1.45], "aim": [0.03, 0.0, 1.36], "lens": 33}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [0.6, -3.4, 1.5], "aim": [0.1, 0.0, 1.3], "lens": 27},
+     {"t": "end", "pos": [0.3, -2.4, 1.45], "aim": [0.05, 0.0, 1.36], "lens": 28}
+    ]
+   },
+   "sound": [
+    ["start", "wind", {"until": "end", "g": -27}],
+    ["start+.1", "footsteps", {"until": "end", "g": -18, "step": 0.61}],
+    ["start+.6", "breath", {"g": -19, "d": 0.9, "going_in": false}]
+   ]
+  }
+ },
+ "shows": ["man"],
+ "weight": -7
+}

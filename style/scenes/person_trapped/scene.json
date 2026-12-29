@@ -1,0 +1,42 @@
+{
+ "shows_text": "One person alone in an air pocket, by candlelight, tapping on the rock to be heard.",
+ "options": {"flooding": {"choices": [["yes", ["flood*", "underwater", "water", "submers*", "submerged", "rain*"]]], "default": "no"}},
+ "moments": {
+  "survivor": {
+   "mood": "waiting",
+   "strong": ["stuck", "trapped", "pocket of air", "air pocket", "buried alive", "pinned"],
+   "support": ["tapping", "tap*", "knock*", "bang*", "rock", "alone", "dark", "air"],
+   "needs_in_story": [["mine*", "shaft*", "tunnel*", "cave", "caves", "cavern*", "well"]],
+   "no": ["in traffic"],
+   "minimum": 1.6,
+   "cues": {
+    "hits": {"words": ["tap*", "knock*", "bang*", "hits"], "fallback": "start+55%"},
+    "stone": {"words": ["rock", "wall"], "fallback": "start+80%"}
+   },
+   "data": {"hits": ["hits+.02", "hits+.38", "hits+.74", "hits+1.1"], "listen": "end-.35"},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [-0.1, -2.75, 0.62], "aim": [0.22, 0, 0.78], "lens": 35},
+     {"t": "hits", "pos": [-0.05, -2.05, 0.92], "aim": [0.28, 0.1, 0.98], "lens": 37},
+     {"t": "end", "pos": [0.02, -1.62, 1.05], "aim": [0.3, 0.15, 1.1], "lens": 38}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [-0.35, -2.7, 0.72], "aim": [0.05, 0, 0.86], "lens": 28},
+     {"t": "hits", "pos": [-0.3, -2.1, 0.92], "aim": [0.08, 0.1, 0.98], "lens": 30},
+     {"t": "end", "pos": [-0.22, -1.75, 1.02], "aim": [0.12, 0.15, 1.04], "lens": 32}
+    ]
+   },
+   "sound": [
+    ["start", "cave", {"until": "end", "g": -22}],
+    ["start", "droplets", {"until": "end", "g": -23}],
+    ["hits+.02", "rock_knock", {"g": -9}],
+    ["hits+.38", "rock_knock", {"g": -10}],
+    ["hits+.74", "rock_knock", {"g": -9}],
+    ["hits+1.1", "rock_knock", {"g": -11}],
+    ["start+.3", "breath", {"g": -24}]
+   ]
+  }
+ },
+ "shows": ["man"],
+ "weight": -4
+}

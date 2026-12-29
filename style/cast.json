@@ -1,0 +1,25 @@
+{
+ "survivor": {
+  "body": "Male_Adult_02",
+  "head": "Male_Adult_02",
+  "clothing": {"shirt": "#a39a86", "sleeve_to": 0.735, "trousers": "#3a3027", "shoe": "#2a1d14"},
+  "hair": {"root": [0.008, 0.005, 0.0035], "tip": [0.035, 0.02, 0.012], "length": 1.1, "messy": 1.7, "strands": 15000},
+  "beard": {"shade": 0.34, "color": "#1d1510", "strands": 5200, "length": 0.0042},
+  "moustache": 1,
+  "eyebrow": {"dy": 0, "thick": 0.95},
+  "suspenders": "#4a2f1f",
+  "dirt": 1,
+  "waistband": 0.985,
+  "random_seed": 7
+ },
+ "rescuer": {
+  "body": "Male_Adult_05",
+  "head": "Male_Adult_05",
+  "clothing": {"shirt": "#7d8a86", "trousers": "#4a3b2c", "shoe": "#2c1f16", "vest": "#5a4230"},
+  "hair": {"root": [0.03, 0.02, 0.012], "tip": [0.12, 0.085, 0.055], "light_limit": 0.45, "length": 0.7, "messy": 0.8, "strands": 11000},
+  "eyebrow": {"dy": 6, "thick": 0.95, "root": [0.03, 0.02, 0.012], "tip": [0.1, 0.07, 0.045]},
+  "dirt": 0.7,
+  "hat": ["fedora", "#5a4530"],
+  "random_seed": 15
+ }
+}

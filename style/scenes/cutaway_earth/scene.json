@@ -1,0 +1,89 @@
+{
+ "shows_text": "The ground cut in half: mine tower and weather above, shaft and tunnels below, someone in an air pocket.",
+ "options": {
+  "soil": {
+   "choices": [
+    ["outback", ["australia*", "outback", "desert*", "sahara", "arizona", "nevada"]],
+    ["snow", ["snow*", "alps", "blizzard", "arctic", "antarctic*"]]
+   ],
+   "default": "field"
+  },
+  "rain": {"choices": [["yes", ["storm*", "rain*"]]], "default": "no"}
+ },
+ "moments": {
+  "flooded": {
+   "shows_text": "a flooded tunnel separates the listeners from the trapped person",
+   "mood": "waiting",
+   "strong": ["underwater", "under water", "submers*", "submerged", "full of water"],
+   "support": ["hear*", "listen*", "rescuer*", "tunnel*", "mine*", "passage*"],
+   "needs_in_story": [["mine*", "shaft*", "tunnel*", "cave", "caves", "cavern*", "well"]],
+   "minimum": 2.0,
+   "continues_with": [],
+   "cues": {
+    "hear": {"words": ["hear*", "heard", "listen*"]},
+    "water": {"words": ["underwater", "under water", "submers*", "submerged", "full of water", "tunnel*"], "fallback": "start+60%"}
+   },
+   "data": {"full": true, "rain": false, "hear": "hear", "hits": ["start+.35", "start+.80", "hear+.35", "hear+.8", "water-.2"]},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [-4.3, -3.6, -10.0], "aim": [-4.5, 0.4, -10.25], "lens": 32},
+     {"t": "start+42%", "pos": [-4.7, -5.4, -11.3], "aim": [-4.9, 0, -11.6], "lens": 32},
+     {"t": "water+.25", "pos": [-4.1, -8.9, -12.6], "aim": [-4.3, 0, -12.9], "lens": 33},
+     {"t": "end", "pos": [-4.3, -8.3, -13.0], "aim": [-4.5, 0, -13.3], "lens": 34}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [-3.6, -3.4, -9.7], "aim": [-3.8, 0.4, -9.9], "lens": 28},
+     {"t": "start+42%", "pos": [-4.0, -5.8, -11.4], "aim": [-4.2, 0, -11.7], "lens": 28},
+     {"t": "water+.25", "pos": [-3.0, -8.4, -12.8], "aim": [-3.2, 0, -13.0], "lens": 28},
+     {"t": "end", "pos": [-2.9, -8.0, -13.1], "aim": [-3.1, 0, -13.3], "lens": 28}
+    ]
+   },
+   "sound": [
+    ["start", "cave", {"until": "end", "g": -23}],
+    ["start+.35", "rock_knock", {"g": -15}],
+    ["start+.80", "rock_knock", {"g": -15}],
+    ["hear+.35", "rock_knock", {"g": -14}],
+    ["hear+.8", "rock_knock", {"g": -15}],
+    ["water", "bubbling", {"until": "end", "g": -15}],
+    ["water-.25", "whoosh", {"d": 1.0, "g": -16}]
+   ]
+  },
+  "fill": {
+   "shows_text": "water goes down the shaft and rises in the tunnel",
+   "mood": "danger",
+   "strong": ["flood*", "water pours", "water rushes"],
+   "support": ["storm*", "rain*", "under", "underground", "feet", "deep", "water", "mine"],
+   "needs_in_story": [["mine*", "shaft*", "tunnel*", "cave", "caves", "cavern*", "well"]],
+   "no": ["flooded with calls"],
+   "minimum": 2.4,
+   "continues_with": ["flooded"],
+   "cues": {"water": {"words": ["flood*", "water"], "fallback": "start+12%"}, "lightning": {"words": ["storm*"], "plus": 0.1}},
+   "data": {"fill": "water", "flash": "lightning", "hits": ["end-1.1", "end-.7", "end-.3"]},
+   "camera": {
+    "vertical": [
+     {"t": "start", "pos": [1.7, -7.2, 1.5], "aim": [0.3, 1, 3.1], "lens": 27},
+     {"t": "start+22%", "pos": [1.2, -8.0, 0.9], "aim": [0.1, 0.3, 1.3], "lens": 28},
+     {"t": "start+55%", "pos": [0, -8.6, -6.2], "aim": [-0.2, 0, -6.9], "lens": 32},
+     {"t": "start+82%", "pos": [-3.5, -9.0, -12.3], "aim": [-3.8, 0, -12.9], "lens": 33},
+     {"t": "end", "pos": [-4.5, -8.2, -12.8], "aim": [-4.7, 0, -13.3], "lens": 35}
+    ],
+    "horizontal": [
+     {"t": "start", "pos": [2.4, -9.5, 1.9], "aim": [0.8, 1, 2.6], "lens": 24},
+     {"t": "start+22%", "pos": [1.6, -10.0, 0.9], "aim": [0.6, 0.3, 1.1], "lens": 25},
+     {"t": "start+55%", "pos": [0, -10, -6.4], "aim": [0.2, 0, -6.9], "lens": 27},
+     {"t": "start+82%", "pos": [-2.4, -9.4, -12.6], "aim": [-2.6, 0, -13.1], "lens": 28},
+     {"t": "end", "pos": [-2.9, -8.6, -13.0], "aim": [-3.1, 0, -13.5], "lens": 30}
+    ]
+   },
+   "sound": [
+    ["start", "rain", {"until": "start+45%", "g": -26}],
+    ["lightning", "thunder", {"g": -9}],
+    ["water", "torrent", {"until": "end", "g": -19}],
+    ["water", "boom", {"g": -9}],
+    ["start+30%", "whoosh", {"d": 1.4, "g": -14}]
+   ]
+  }
+ },
+ "shows": ["man"],
+ "weight": -1
+}
